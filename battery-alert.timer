@@ -1,0 +1,9 @@
+[Unit]
+Description=Start Low Battery Alert Service at Login
+
+[Timer]
+OnBootSec=10sec
+Unit=battery-alert.service
+
+[Install]
+WantedBy=timers.target

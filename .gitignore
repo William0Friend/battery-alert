@@ -1,0 +1,6 @@
+# battery-alert/.gitignore
+*.log
+*.tmp
+nohup.out
+.DS_Store
+

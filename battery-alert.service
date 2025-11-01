@@ -1,0 +1,12 @@
+[Unit]
+Description=Low Battery Alert Daemon
+
+[Service]
+ExecStart=%h/.local/bin/battery-alert.sh
+Restart=always
+RestartSec=30
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=default.target
